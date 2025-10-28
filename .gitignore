@@ -1,0 +1,17 @@
+﻿# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PHP / vendor / logs
+/vendor/
+node_modules/
+*.log
+
+# Local DB credentials - don't commit real credentials
+db_connect.php
+*.sql
+
+# temporary
+*.tmp
